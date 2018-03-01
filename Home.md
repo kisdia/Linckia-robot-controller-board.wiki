@@ -9,21 +9,21 @@ The Linckia robot controller board is a very small board with a lot of built in 
 
 The Surveyor Rover comes with the Linckia v5.0 Controller
 
-Carambola2 wifi enabled processor, featuring a Qualcomm/Atheros AR9331 SoC @400MHz
-OpenWRT linux kernel
-Custom easy access control GUI
-Leonardo compatible Arduino, with ATMEGA32U4
-4 Port Powered USB Hub, 3 available for expansion use
-1S Lithium Battery Charger, with reverse polarity protection
-2-5v Power Management
-4 DC Motor Drivers, 1.5A per 2 Channels, can be paired and used as 2 Stepper Motor Controllers
-3 PWM outputs, usable as Servo Control Outputs
-6 Analog Inputs, optional self-battery monitoring
-2 Serial Ports
-1 I2C
-Self-reset and On/Off switch
-3 LEDs
-5v and 3.3v Outputs
+* Carambola2 wifi enabled processor, featuring a Qualcomm/Atheros AR9331 SoC @400MHz
+* OpenWRT linux kernel
+* Custom easy access control GUI
+* Leonardo compatible Arduino, with ATMEGA32U4
+* 4 Port Powered USB Hub, 3 available for expansion use
+* 1S Lithium Battery Charger, with reverse polarity protection
+* 2-5v Power Management
+* 4 DC Motor Drivers, 1.5A per 2 Channels, can be paired and used as 2 Stepper Motor Controllers
+* 3 PWM outputs, usable as Servo Control Outputs
+* 6 Analog Inputs, optional self-battery monitoring
+* 2 Serial Ports
+* 1 I2C
+* Self-reset and On/Off switch
+* 3 LEDs
+* 5v and 3.3v Outputs
 
 ## Linckia Software
 
