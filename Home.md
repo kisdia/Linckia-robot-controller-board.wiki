@@ -3,7 +3,7 @@
 
 The Surveyor Rover kit is available for purchase from Active Robots and it uses the Linckia Robot controller board. While basic functionality is accessible to anyone via the integrated web GUI the kit is intended for the advanced user who explored the basics of using linux, coding and networking with other computers such as the Raspberry Pi.
 
-Linckia board
+## Linckia board
 
 The Linckia robot controller board is a very small board with a lot of built in functionality. It can be used right out of the box with a many different types of robots, but this page mainly discusses it uses with the Surveyor Rover kit.
 
@@ -24,21 +24,22 @@ Leonardo compatible Arduino, with ATMEGA32U4
 Self-reset and On/Off switch
 3 LEDs
 5v and 3.3v Outputs
-Linckia Software
+
+## Linckia Software
 
 As well as the easy to use gui, the Linckia controller board can be used with the Robot Operating System, ROS!
 
 The code needed is available on github.
 
-Open Source
+## Open Source
 
 All the code is free and open source! To get involved visit the github page.
 
-Safety warnings
+# Safety warnings
 
 The Linckia board has a lot of pins close to one another. If the board is dropped on metallic surface or loose wires short two pins together it is possible to damage the board. We recommend always fixing the board to a robot or another casing and connecting all other wires before putting in the batteries even when the switch is off. When modifying hardware always disconnect the battery first. Note how ground pins are always toward the edge of the board.
 
-First time setup
+# First time setup
 
 The image above show the Linckia robot controller board version 1.063. To power it the switch and the battery needs to be connected. The ground (negative) line from the battery should be wired to the pin towards the edge of the board. The board has reverse voltage protection that protects the chips getting damaged. Instead of the battery a power supply can be used on the battery pins (recommended) or on the pins labeled raw. Please do not exceed 5 V when using a power supply (recommended 4.5V, absolute maximum 6V). It is recommended not to use less than 2.5V. There is an optional LED output from the two pins next to the switch however there is a built in blue LED that will turn on (solid) less than a second after the switch has been turned on and will start flashing in a heartbeat pattern once the board is booted. Next to the switch there are two pins that are raw power from battery (ground towards the edge of the board). In the block of pins next to it there is SERIAL1 and SERIAL2 (discussed later under Serial access) and 3 servo outputs that will be used for the arm add-on but it can be used for standard servos. Alternatively the pins can be used as PWM output. Note that the pins are arranged in servo connector layout, each row of 3 perpendicular to the boards edge, ground towards the edge of the board, positive line in the middle and pwm signal towards the inside of the board. The 4 DC motor output (can also be used as 2 stepper output) is following 8 pins. Each channel for a DC motor is 2 pins with Channel 1 being closest to the servo outputs. For basic control in the GUI channel 1 and 3 are the same and channel 2 and 4 are the same. We recommend connecting the motors in the Surveyor rover to channel 1 and channel 4. 6 analog inputs and JTAG programmer will be discussed later. Additionally there is a micro USB connector for battery charging and a 5V and 3.3V power output in between the two USB ports.
 
